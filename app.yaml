@@ -1,0 +1,23 @@
+command:
+  - gunicorn
+  - --bind
+  - "0.0.0.0:8000"
+  - --workers
+  - "2"
+  - --timeout
+  - "120"
+  - "app:app"
+
+env:
+  - name: DB_HOST
+    value: ep-bitter-union-d811868l.database.us-east-2.cloud.databricks.com
+  - name: DB_NAME
+    value: databricks_postgres
+  - name: DB_USER
+    value: STUDENT2
+  - name: DB_PASSWORD
+    value: npg_vnkjJ8mALZ1X
+  - name: DB_PORT
+    value: "5432"
+  - name: PORT
+    value: "8000"
